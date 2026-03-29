@@ -1,0 +1,19 @@
+<!-- Put this inside your <body> tag -->
+<section style="padding: 100px 20px; text-align: center; background: #05070a;">
+    <div style="background: #11141b; padding: 30px; border-radius: 15px; border: 1px solid #00f2ff; display: inline-block;">
+        <h2 style="color: #00f2ff; margin-bottom: 20px;">Simple Calculator</h2>
+        
+        <input type="number" id="n1" placeholder="Num 1" style="padding: 10px; width: 80px; border-radius: 5px; border: none;">
+        <input type="number" id="n2" placeholder="Num 2" style="padding: 10px; width: 80px; border-radius: 5px; border: none;">
+        
+        <div style="margin-top: 20px;">
+            <button onclick="calc('add')" style="padding: 10px 20px; background: #00f2ff; border: none; font-weight: bold; cursor: pointer;">+</button>
+            <button onclick="calc('sub')" style="padding: 10px 20px; background: #00f2ff; border: none; font-weight: bold; cursor: pointer;">-</button>
+        </div>
+
+        <h1 style="color: white; margin-top: 20px;">Result: <span id="answer" style="color: #00f2ff;">0</span></h1>
+    </div>
+</section>
+
+<!-- VERY IMPORTANT: This must be at the very bottom, right before </body> -->
+<script src="script.js"></script>
